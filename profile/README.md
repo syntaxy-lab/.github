@@ -1,7 +1,5 @@
 <div align="center">
 
-<br />
-
 <h1>Syntaxy · 晶格星河</h1>
 
 <p>
